@@ -13,9 +13,8 @@ export const getWeather = async () => {
 
 export const getNews = async () => {
     const response = await axios.get(
-        `https://newsapi.org/v2/top-headlines?country=us&apiKey=${NEWS_API_KEY}`
+        `https://gnews.io/api/v4/top-headlines?category=general&lang=en&apikey=687bf60dcbe99026e77186c917e02f9f`
     );
 
     return response.data.articles;
 };
-

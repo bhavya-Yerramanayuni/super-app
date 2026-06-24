@@ -42,8 +42,8 @@ function NewsWidget() {
         <div className="bg-white rounded-xl overflow-hidden h-full">
             <img
                 src={
-                    articles[index].urlToImage ||
-                    "https://via.placeholder.com/600x300"
+                    articles[index].image ||
+                    "https://via.placeholder.com/600x300?text=News"
                 }
                 alt="news"
                 className="w-full h-[250px] object-cover"
