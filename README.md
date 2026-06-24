@@ -1,36 +1,42 @@
 # Super App
 
-A React-based entertainment dashboard built as part of the Frontend Challenge.
+A React + Vite based entertainment dashboard application built as part of the Frontend Challenge.
+
+## Live Demo
+
+https://super-app-theta-one.vercel.app/
+
+## GitHub Repository
+
+https://github.com/bhavya-Yerramanayuni/super-app
 
 ## Features
 
-### Registration
+### Authentication & Registration
 
-* Name validation
-* Username validation
-* Email validation
-* Mobile number validation
+* User registration form
+* Form validation for Name, Username, Email and Mobile Number
 
-### Category Selection
+### Category Onboarding
 
 * Select entertainment categories
 * Minimum 3 categories required to continue
 
 ### Dashboard
 
-* User Profile Widget
-* Live Weather Widget
-* Auto-Rotating News Feed
-* Notes Widget with Local Storage
+* User Profile display
+* Weather Widget using OpenWeather API
 * Countdown Timer
+* Notes Widget with Local Storage persistence
+* News Feed with automatic updates
 
 ### Entertainment Discovery
 
-* Dynamic Movie Recommendations
-* Movie Details Modal
-* Hover Animations
+* Movie recommendations based on selected categories
+* Hover effects and animations
+* Movie details modal with cast, rating and overview
 
-## Tech Stack
+## Technologies Used
 
 * React
 * Vite
@@ -41,46 +47,35 @@ A React-based entertainment dashboard built as part of the Frontend Challenge.
 
 ## APIs Used
 
-### Weather API
-
-OpenWeatherMap API
-
-### News API
-
-NewsAPI
-
-### Movies API
-
-TMDB API
+* OpenWeather API
+* GNews API
+* TMDB Movie API
 
 ## Installation
 
 Clone the repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/bhavya-Yerramanayuni/super-app.git
+
+Navigate to project folder:
+
+cd super-app
 
 Install dependencies:
 
 npm install
 
-Run development server:
+Start development server:
 
 npm run dev
 
-Create production build:
+Build for production:
 
 npm run build
 
-## Project Structure
+## Deployment
 
-src/
-├── components/
-├── pages/
-├── services/
-├── store/
-├── App.jsx
-└── main.jsx
+The application is deployed on Vercel.
 
-## Author
-
-Bhavya
+Live URL:
+https://super-app-theta-one.vercel.app/
