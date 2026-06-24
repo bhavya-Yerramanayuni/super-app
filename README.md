@@ -1,10 +1,14 @@
 # Super App
 
-A React + Vite based entertainment dashboard application built as part of the Frontend Challenge.
+Frontend Challenge submission built using React, Vite, Zustand, React Router, Axios, and Tailwind CSS.
 
-## Live Demo
+## Deployment URL
 
 https://super-app-theta-one.vercel.app/
+
+## Video Walkthrough
+
+https://drive.google.com/file/d/1En8ERq0vfr8369XqfuFJ532U8k6Xo8tW/view?usp=sharing
 
 ## GitHub Repository
 
@@ -15,26 +19,26 @@ https://github.com/bhavya-Yerramanayuni/super-app
 ### Authentication & Registration
 
 * User registration form
-* Form validation for Name, Username, Email and Mobile Number
+* Validation for Name, Username, Email, and Mobile Number
 
 ### Category Onboarding
 
-* Select entertainment categories
+* Entertainment category selection
 * Minimum 3 categories required to continue
 
 ### Dashboard
 
-* User Profile display
-* Weather Widget using OpenWeather API
-* Countdown Timer
+* User Profile
+* Live Weather Widget
+* News Feed with auto updates
 * Notes Widget with Local Storage persistence
-* News Feed with automatic updates
+* Countdown Timer
 
 ### Entertainment Discovery
 
-* Movie recommendations based on selected categories
-* Hover effects and animations
-* Movie details modal with cast, rating and overview
+* Dynamic movie recommendations based on selected categories
+* Hover animations
+* Movie details modal with rating, cast, runtime, genres, and overview
 
 ## Technologies Used
 
@@ -49,33 +53,40 @@ https://github.com/bhavya-Yerramanayuni/super-app
 
 * OpenWeather API
 * GNews API
-* TMDB Movie API
+* TMDB API
 
-## Installation
+## Installation & Setup
 
-Clone the repository:
+### Clone Repository
 
+```bash
 git clone https://github.com/bhavya-Yerramanayuni/super-app.git
+```
 
-Navigate to project folder:
+### Navigate to Project Directory
 
+```bash
 cd super-app
+```
 
-Install dependencies:
+### Install Dependencies
 
+```bash
 npm install
+```
 
-Start development server:
+### Start Development Server
 
+```bash
 npm run dev
+```
 
-Build for production:
+### Build for Production
 
+```bash
 npm run build
+```
 
 ## Deployment
 
-The application is deployed on Vercel.
-
-Live URL:
-https://super-app-theta-one.vercel.app/
+The application is deployed on Vercel and can be accessed using the deployment URL provided above.
